@@ -102,7 +102,7 @@ Crea un archivo `.env` en la raíz del proyecto con las siguientes variables:
 
 | Variable | Descripción | Ejemplo |
 | --- | --- | --- |
-| `MONGODB_URI_PRODUCTION` | Cadena de conexión a la base de datos MongoDB | `mongodb+srv://user:pass@cluster.mongodb.net/renta_vehiculos` |
+| `MONGODB_URI_PRODUCTION` | Cadena de conexión a la base de datos MongoDB | `mongodb+srv://<usuario>:<clave>@<cluster>.mongodb.net/renta_vehiculos` |
 | `JWT_SECRET` | Clave secreta para firmar y verificar los tokens JWT | `tu_clave_secreta_jwt` |
 | `PORT` | Puerto HTTP del servidor *(opcional, por defecto `3000`)* | `3000` |
 
